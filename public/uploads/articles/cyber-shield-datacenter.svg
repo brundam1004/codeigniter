@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Cybersecurity Illustration">
+  <rect width="640" height="360" fill="#eeeeee" stroke="#cccccc" stroke-width="2"/>
+  <path d="M320 65 L405 98 L405 168 C405 215 365 244 320 260 C275 244 235 215 235 168 L235 98 Z" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+  <rect x="292" y="148" width="56" height="46" fill="#e5e5e5" stroke="#111111" stroke-width="3"/>
+  <path d="M303 148 V132 C303 121 337 121 337 132 V148" fill="none" stroke="#111111" stroke-width="3"/>
+  <circle cx="320" cy="171" r="5" fill="#111111"/>
+  <text x="320" y="295" text-anchor="middle" fill="#111111" font-family="Arial, sans-serif" font-size="20" font-weight="bold">CYBERSECURITY</text>
+  <text x="320" y="320" text-anchor="middle" fill="#555555" font-family="Arial, sans-serif" font-size="14">Network Defense &amp; Data Protection</text>
+</svg>

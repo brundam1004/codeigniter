@@ -1,0 +1,53 @@
+body {
+    background: #f5f7fb;
+    color: #202938;
+}
+
+.hero {
+    background: linear-gradient(120deg, #dceafe, #f4e8ff);
+    padding: 3rem;
+    border-radius: 1rem;
+}
+
+.news-card {
+    border: 0;
+    overflow: hidden;
+}
+
+.news-card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.article {
+    max-width: 850px;
+}
+
+.article-content {
+    font-size: 1.08rem;
+    line-height: 1.8;
+    white-space: normal;
+}
+
+.form-card {
+    max-width: 650px;
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 12px #0000000d;
+}
+
+.table {
+    vertical-align: middle;
+}
+
+.thumb-sm {
+    width: 60px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 0.25rem;
+}
+
+footer {
+    margin-top: 4rem;
+}
